@@ -4,44 +4,44 @@
         <description><![CDATA[Latest editorials from The Daily Observer]]></description>
         <link>https://observerbd.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 11:20:40 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 19:48:08 GMT</lastBuildDate>
         <atom:link href="https://observerbd.com/menu/199" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 29 Nov 2026 11:20:40 GMT</pubDate>
+        <pubDate>Sun, 29 Nov 2026 19:48:08 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Restoring Stability to Save Our Garment Industry]]></title>
-            <description><![CDATA[Media reports that global fashion brands have withdrawn $254 million worth of apparel orders from]]></description>
-            <link>https://observerbd.com/news/609521</link>
-            <guid isPermaLink="true">https://observerbd.com/news/609521</guid>
-            <pubDate>Sun, 29 Nov 2026 11:20:40 GMT</pubDate>
+            <title><![CDATA[Need Proper Planning to Solve Problems in Dhaka, Not Mega Projects]]></title>
+            <description><![CDATA[Dhaka is not merely our capital city; it is a city we love. While we]]></description>
+            <link>https://observerbd.com/news/609767</link>
+            <guid isPermaLink="true">https://observerbd.com/news/609767</guid>
+            <dc:creator><![CDATA[Barrister Omar Sadat]]></dc:creator>
+            <pubDate>Sun, 29 Nov 2026 19:48:08 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/11/29/ob_1795968076_th.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Children Leaving, the Economy Is Paying the Price]]></title>
+            <description><![CDATA[Our children pack their bags, say goodbye to their families and leave home in search]]></description>
+            <link>https://observerbd.com/news/609768</link>
+            <guid isPermaLink="true">https://observerbd.com/news/609768</guid>
+            <dc:creator><![CDATA[Khan A R M Mostofa Jamal]]></dc:creator>
+            <pubDate>Sun, 29 Nov 2026 19:48:08 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/11/29/ob_1795968165_th.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Ensure Fair Textbook Printing Free of Fascist Ghosts]]></title>
+            <description><![CDATA[According to a recent report published by this newspaper, four printing firms linked to a]]></description>
+            <link>https://observerbd.com/news/609769</link>
+            <guid isPermaLink="true">https://observerbd.com/news/609769</guid>
+            <pubDate>Sun, 29 Nov 2026 19:48:08 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/no_image.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Energy Crisis and Its Impact on Industrialisation]]></title>
-            <description><![CDATA[Dear Sir,Bangladesh’s industrial sector is increasingly struggling with an unreliable energy supply. Frequent power outages]]></description>
-            <link>https://observerbd.com/news/609522</link>
-            <guid isPermaLink="true">https://observerbd.com/news/609522</guid>
+            <title><![CDATA[Let University Rooftops Power Better Learning]]></title>
+            <description><![CDATA[Dear Sir,A university roof usually keeps students dry and classrooms shaded. Perhaps it is time]]></description>
+            <link>https://observerbd.com/news/609770</link>
+            <guid isPermaLink="true">https://observerbd.com/news/609770</guid>
             <dc:creator><![CDATA[Letter To the Editor]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 11:20:40 GMT</pubDate>
+            <pubDate>Sun, 29 Nov 2026 19:48:08 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/no_image.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Whither the Philosophy of Islamic Economics and Intellectual Thought?]]></title>
-            <description><![CDATA[Since its inception over eighty years past, a self-professed field of Islamic Economics, and now]]></description>
-            <link>https://observerbd.com/news/609523</link>
-            <guid isPermaLink="true">https://observerbd.com/news/609523</guid>
-            <dc:creator><![CDATA[Prof Dr Masudul Alam Choudhury]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 11:20:40 GMT</pubDate>
-            <enclosure url="https://www.observerbd.com:443/2026/11/28/ob_1795876380_th.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why Citizens Must Be Heard Before a Bill Is Passed]]></title>
-            <description><![CDATA[In his book ‘Between Facts and Norms’, German sociologist and legal theorist Jürgen Habermas argues]]></description>
-            <link>https://observerbd.com/news/609524</link>
-            <guid isPermaLink="true">https://observerbd.com/news/609524</guid>
-            <dc:creator><![CDATA[Jarin Tasnim Kibria]]></dc:creator>
-            <pubDate>Sun, 29 Nov 2026 11:20:40 GMT</pubDate>
-            <enclosure url="https://www.observerbd.com:443/2026/11/28/ob_1795876344_th.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
