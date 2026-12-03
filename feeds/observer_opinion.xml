@@ -4,17 +4,44 @@
         <description><![CDATA[Latest opinion pieces from The Daily Observer]]></description>
         <link>https://observerbd.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 12:08:01 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 03 Dec 2026 15:29:10 GMT</lastBuildDate>
         <atom:link href="https://observerbd.com/menu/246" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+        <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Biswa Ijtema 2027 stands at a crossroads]]></title>
+            <description><![CDATA[Every January, the eyes of the Muslim world turn to Tongi, on the outskirts of]]></description>
+            <link>https://observerbd.com/news/610711</link>
+            <guid isPermaLink="true">https://observerbd.com/news/610711</guid>
+            <dc:creator><![CDATA[Moulana M A Karim Ibn Mosobbir]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
+            <enclosure url="https://observerbd.com/2026/12/03/ob_81.1796292449_th.JPG" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[AI's thirst: Is water the next global crisis?]]></title>
+            <description><![CDATA[As artificial intelligence (AI) continues to transform the world, water is emerging as one of]]></description>
+            <link>https://observerbd.com/news/610680</link>
+            <guid isPermaLink="true">https://observerbd.com/news/610680</guid>
+            <dc:creator><![CDATA[Abida Jannat Mohima]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
+            <enclosure url="https://observerbd.com/2026/12/03/ob_81.1796286911_th.JPG" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[The man who crippled neo-colonialism; what Dhaka can learn from it]]></title>
+            <description><![CDATA[Burkina Faso is a landlocked; Muslim-majority country in West Africa that long depended on foreign]]></description>
+            <link>https://observerbd.com/news/610667</link>
+            <guid isPermaLink="true">https://observerbd.com/news/610667</guid>
+            <dc:creator><![CDATA[Observer Special Report]]></dc:creator>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
+            <enclosure url="https://observerbd.com/2026/12/03/ob_76.1796282169_th.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Navigating pigmented lesions: Clinical vigilance and oncological safety in plastic surgery]]></title>
             <description><![CDATA[In the quiet ritual of a mirror examination, a small, previously unnoticed mole on the]]></description>
             <link>https://observerbd.com/news/610239</link>
             <guid isPermaLink="true">https://observerbd.com/news/610239</guid>
             <dc:creator><![CDATA[Prof. Dr Ayub Ali]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/12/01/ob_75.1796135362_th.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -23,7 +50,7 @@
             <link>https://observerbd.com/news/610169</link>
             <guid isPermaLink="true">https://observerbd.com/news/610169</guid>
             <dc:creator><![CDATA[Tanjeem]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/12/01/ob_34.1796118492_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -32,7 +59,7 @@
             <link>https://observerbd.com/news/610081</link>
             <guid isPermaLink="true">https://observerbd.com/news/610081</guid>
             <dc:creator><![CDATA[Aamir Al Hamza]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/12/01/ob_82.1796064017_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -41,7 +68,7 @@
             <link>https://observerbd.com/news/609961</link>
             <guid isPermaLink="true">https://observerbd.com/news/609961</guid>
             <dc:creator><![CDATA[Ayesha Akter]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/30/ob_75.1796042344_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -50,7 +77,7 @@
             <link>https://observerbd.com/news/609907</link>
             <guid isPermaLink="true">https://observerbd.com/news/609907</guid>
             <dc:creator><![CDATA[By Professor Dr. Ayub Ali]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/30/ob_76.1796024412_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -59,7 +86,7 @@
             <link>https://observerbd.com/news/609020</link>
             <guid isPermaLink="true">https://observerbd.com/news/609020</guid>
             <dc:creator><![CDATA[Dr. Md. Sohel Rana]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/26/ob_34.1795676297_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -68,7 +95,7 @@
             <link>https://observerbd.com/news/608810</link>
             <guid isPermaLink="true">https://observerbd.com/news/608810</guid>
             <dc:creator><![CDATA[Mst. Anjuman Ara Sumi]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/25/ob_82.1795605599_th.JPG" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -77,7 +104,7 @@
             <link>https://observerbd.com/news/608544</link>
             <guid isPermaLink="true">https://observerbd.com/news/608544</guid>
             <dc:creator><![CDATA[Aamir Al Hamza]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/25/ob_82.1795544848_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -86,7 +113,7 @@
             <link>https://observerbd.com/news/608021</link>
             <guid isPermaLink="true">https://observerbd.com/news/608021</guid>
             <dc:creator><![CDATA[Karim Ibne Mosobbir]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -95,7 +122,7 @@
             <link>https://observerbd.com/news/607850</link>
             <guid isPermaLink="true">https://observerbd.com/news/607850</guid>
             <dc:creator><![CDATA[Sakia Kawser Siddique]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/21/ob_75.1795277202_th.jpeg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -104,7 +131,7 @@
             <link>https://observerbd.com/news/607770</link>
             <guid isPermaLink="true">https://observerbd.com/news/607770</guid>
             <dc:creator><![CDATA[Sakia Kawser Siddique]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/21/ob_75.1795259881_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -113,7 +140,7 @@
             <link>https://observerbd.com/news/607546</link>
             <guid isPermaLink="true">https://observerbd.com/news/607546</guid>
             <dc:creator><![CDATA[Aamir Al Hamza]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/26/ob_82.1795633309_th.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
@@ -122,35 +149,8 @@
             <link>https://observerbd.com/news/607521</link>
             <guid isPermaLink="true">https://observerbd.com/news/607521</guid>
             <dc:creator><![CDATA[Salauddin]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
+            <pubDate>Thu, 03 Dec 2026 15:29:10 GMT</pubDate>
             <enclosure url="https://observerbd.com/2026/11/20/ob_82.1795173384_th.JPG" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Women]]></title>
-            <description><![CDATA[Women Farhin Rahman TarannumI would choose to be a girl in every single lifetime,I would]]></description>
-            <link>https://observerbd.com/news/607490</link>
-            <guid isPermaLink="true">https://observerbd.com/news/607490</guid>
-            <dc:creator><![CDATA[Farhin Rahman Tarannum]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
-            <enclosure url="https://observerbd.com/2026/11/20/ob_76.1795163329_th.jpeg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Expectations for a prosperous Bangladesh under the leadership of Tarique Rahman]]></title>
-            <description><![CDATA[A birthday is a special occasion for personal joy and self-reflection. However, the birthdays of]]></description>
-            <link>https://observerbd.com/news/607486</link>
-            <guid isPermaLink="true">https://observerbd.com/news/607486</guid>
-            <dc:creator><![CDATA[Prof Dr. Mohammad Siddiqur Rahman Khan]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
-            <enclosure url="https://observerbd.com/2026/11/20/ob_76.1795161313_th.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[A pioneering engineering professional advancing rooftop solar energy in B’desh]]></title>
-            <description><![CDATA[At a time when Bangladesh is increasingly focusing on renewable energy to address energy security,]]></description>
-            <link>https://observerbd.com/news/606769</link>
-            <guid isPermaLink="true">https://observerbd.com/news/606769</guid>
-            <dc:creator><![CDATA[Somiron Mistry]]></dc:creator>
-            <pubDate>Wed, 02 Dec 2026 12:08:01 GMT</pubDate>
-            <enclosure url="https://observerbd.com/2026/11/17/ob_76.1794904711_th.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
