@@ -4,44 +4,44 @@
         <description><![CDATA[Latest editorials from The Daily Observer]]></description>
         <link>https://observerbd.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 13 Dec 2026 08:57:39 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 14 Dec 2026 00:31:42 GMT</lastBuildDate>
         <atom:link href="https://observerbd.com/menu/199" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 13 Dec 2026 08:57:39 GMT</pubDate>
+        <pubDate>Mon, 14 Dec 2026 00:31:42 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Eleven years on, EC hotline 105 still fails ordinary voters]]></title>
-            <description><![CDATA[With the first phase of the Union Parishad elections scheduled for January 21, 2027, millions]]></description>
-            <link>https://observerbd.com/news/612999</link>
-            <guid isPermaLink="true">https://observerbd.com/news/612999</guid>
-            <pubDate>Sun, 13 Dec 2026 08:57:39 GMT</pubDate>
+            <title><![CDATA[When antibiotics fail: Is Bangladesh ready for Phage therapy?]]></title>
+            <description><![CDATA[Imagine a patient suffering from a bacterial infection for years, undergoing repeated surgeries and receiving]]></description>
+            <link>https://observerbd.com/news/613218</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613218</guid>
+            <dc:creator><![CDATA[Dr Md Ramim Tanver Rahman]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 00:31:42 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/12/13/ob_1797177139_th.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[BARTA: A landmark initiative in banking sector]]></title>
+            <description><![CDATA[The global banking industry is undergoing a rapid transformation in trade finance through the adoption]]></description>
+            <link>https://observerbd.com/news/613219</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613219</guid>
+            <dc:creator><![CDATA[M A Masum]]></dc:creator>
+            <pubDate>Mon, 14 Dec 2026 00:31:42 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/12/13/ob_1797177200_th.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Our skies must be safe, so must our people]]></title>
+            <description><![CDATA[A nation’s sovereignty extends to its skies just as much as to its land and]]></description>
+            <link>https://observerbd.com/news/613220</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613220</guid>
+            <pubDate>Mon, 14 Dec 2026 00:31:42 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Stop overcharging families for ambulance services]]></title>
-            <description><![CDATA[Dear Sir,I would like to draw attention to ambulance and broker syndicates operating outside government]]></description>
-            <link>https://observerbd.com/news/613000</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613000</guid>
+            <title><![CDATA[What Bangladesh loses when haors and beels disappear]]></title>
+            <description><![CDATA[Dear Sir,Haors and beels are more than beautiful parts of Bangladesh’s countryside. They provide fish,]]></description>
+            <link>https://observerbd.com/news/613221</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613221</guid>
             <dc:creator><![CDATA[Letter To the Editor]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 08:57:39 GMT</pubDate>
+            <pubDate>Mon, 14 Dec 2026 00:31:42 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ganges treaty ends, putting Two governments on trial]]></title>
-            <description><![CDATA[The Ganges is once again confronting history! In 1976, Maulana Bhashani led thousands towards Farakka]]></description>
-            <link>https://observerbd.com/news/613001</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613001</guid>
-            <dc:creator><![CDATA[ARNAB ASHRAF]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 08:57:39 GMT</pubDate>
-            <enclosure url="https://www.observerbd.com:443/2026/12/12/ob_1797085336_th.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why Bangladesh must invest in making the machines it now imports]]></title>
-            <description><![CDATA[Over the past five decades, Bangladesh has achieved remarkable economic and social transformation. From a]]></description>
-            <link>https://observerbd.com/news/613002</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613002</guid>
-            <dc:creator><![CDATA[Shahiduzzaman]]></dc:creator>
-            <pubDate>Sun, 13 Dec 2026 08:57:39 GMT</pubDate>
-            <enclosure url="https://www.observerbd.com:443/2026/12/12/ob_1797085242_th.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
