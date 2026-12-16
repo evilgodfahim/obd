@@ -4,43 +4,44 @@
         <description><![CDATA[Latest editorials from The Daily Observer]]></description>
         <link>https://observerbd.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 06:16:05 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 17:43:55 GMT</lastBuildDate>
         <atom:link href="https://observerbd.com/menu/199" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 06:16:05 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 17:43:55 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Bangladesh did not stand alone in 1971]]></title>
-            <description><![CDATA[The 1971 Liberation War was fundamentally a popular movement against political disenfranchisement and state violence.]]></description>
-            <link>https://observerbd.com/news/613754</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613754</guid>
-            <dc:creator><![CDATA[Rajeev Ahmed]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 06:16:05 GMT</pubDate>
-            <enclosure url="https://www.observerbd.com:443/2026/12/15/ob_1797352488_th.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Building a just, humane Bangladesh in the spirit of victory]]></title>
-            <description><![CDATA[December 16 marks the Great Victory Day of Bangladesh. This day stands as a glorious]]></description>
-            <link>https://observerbd.com/news/613755</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613755</guid>
-            <dc:creator><![CDATA[Lion Md Gani Miah Babul]]></dc:creator>
-            <pubDate>Wed, 16 Dec 2026 06:16:05 GMT</pubDate>
-            <enclosure url="https://www.observerbd.com:443/2026/12/15/ob_1797352535_th.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Victory Day must cut across all party lines]]></title>
-            <description><![CDATA[As Bangladesh celebrates its 55th Victory Day today, we believe the occasion calls for more]]></description>
-            <link>https://observerbd.com/news/613756</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613756</guid>
-            <pubDate>Wed, 16 Dec 2026 06:16:05 GMT</pubDate>
+            <title><![CDATA[Defending independence through fair governance, vigilance]]></title>
+            <description><![CDATA[We welcome Prime Minister Tarique Rahman’s timely message at the Great Victory Day discussion meeting]]></description>
+            <link>https://observerbd.com/news/613917</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613917</guid>
+            <pubDate>Wed, 16 Dec 2026 17:43:55 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Ensure public safety on Victory Day]]></title>
-            <description><![CDATA[Dear Sir,As the nation prepares to celebrate Victory Day on December 16, ensuring public safety]]></description>
-            <link>https://observerbd.com/news/613757</link>
-            <guid isPermaLink="true">https://observerbd.com/news/613757</guid>
-            <pubDate>Wed, 16 Dec 2026 06:16:05 GMT</pubDate>
+            <title><![CDATA[Ensuring safe transportation in dense fog]]></title>
+            <description><![CDATA[Dear Sir,With the arrival of winter, dense fog has become a common sight in many]]></description>
+            <link>https://observerbd.com/news/613918</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613918</guid>
+            <dc:creator><![CDATA[Letter To the Editor]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 17:43:55 GMT</pubDate>
             <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[KNF’s demand and the role of ICRC]]></title>
+            <description><![CDATA[Following an attack by the Kuki-Chin National Front (KNF) in the remote Hatichhara border area]]></description>
+            <link>https://observerbd.com/news/613919</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613919</guid>
+            <dc:creator><![CDATA[M A Halim]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 17:43:55 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/12/16/ob_1797429142_th.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Rewriting South Asia’s hydro-politics]]></title>
+            <description><![CDATA[Cartographers draw borders in ink, yet nature ignores them in water. Across South Asia, the]]></description>
+            <link>https://observerbd.com/news/613920</link>
+            <guid isPermaLink="true">https://observerbd.com/news/613920</guid>
+            <dc:creator><![CDATA[Md Tareq Hasan]]></dc:creator>
+            <pubDate>Wed, 16 Dec 2026 17:43:55 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/12/16/ob_1797429068_th.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
