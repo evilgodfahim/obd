@@ -1,19 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <channel>
-        <title><![CDATA[The Daily Observer – Editorial (error fallback)]]></title>
-        <description><![CDATA[RSS feed could not scrape, showing placeholder]]></description>
+        <title><![CDATA[The Daily Observer – Editorial]]></title>
+        <description><![CDATA[Latest editorials from The Daily Observer]]></description>
         <link>https://observerbd.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 19:26:59 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 23:32:49 GMT</lastBuildDate>
         <atom:link href="https://observerbd.com/menu/199" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 19:26:59 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 23:32:49 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Feed generation failed]]></title>
-            <description><![CDATA[An error occurred during scraping.]]></description>
-            <link>https://observerbd.com</link>
-            <guid isPermaLink="true">https://observerbd.com</guid>
-            <pubDate>Fri, 18 Dec 2026 19:26:59 GMT</pubDate>
+            <title><![CDATA[Essential medicines must remain affordable to everyone]]></title>
+            <description><![CDATA[When someone in a family falls ill, buying medicine becomes an immediate necessity. Irrespective of]]></description>
+            <link>https://observerbd.com/news/614360</link>
+            <guid isPermaLink="true">https://observerbd.com/news/614360</guid>
+            <pubDate>Fri, 18 Dec 2026 23:32:49 GMT</pubDate>
+            <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Enforce medicine price lists at all pharmacies]]></title>
+            <description><![CDATA[Dear Sir,Medicines are essential for saving lives, yet the absence of clearly displayed and updated]]></description>
+            <link>https://observerbd.com/news/614361</link>
+            <guid isPermaLink="true">https://observerbd.com/news/614361</guid>
+            <dc:creator><![CDATA[Letter To the Editor]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 23:32:49 GMT</pubDate>
+            <enclosure url="https://observerbd.com/images/FB-Share.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Rising wages, costs put our apparel exports to the test]]></title>
+            <description><![CDATA[The decision to raise garments exporting sector’s workers’ minimum monthly wage to Tk17,000, a 36]]></description>
+            <link>https://observerbd.com/news/614362</link>
+            <guid isPermaLink="true">https://observerbd.com/news/614362</guid>
+            <dc:creator><![CDATA[Alhajj Salim Rahman]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 23:32:49 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/12/18/ob_1797601603_th.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Can Bangladesh’s pharmaceutical industry survive without LDC patent flexibilities?]]></title>
+            <description><![CDATA[The development of the pharmaceutical industry in Bangladesh is one of the few success stories]]></description>
+            <link>https://observerbd.com/news/614363</link>
+            <guid isPermaLink="true">https://observerbd.com/news/614363</guid>
+            <dc:creator><![CDATA[Taslima Akter Mim]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 23:32:49 GMT</pubDate>
+            <enclosure url="https://www.observerbd.com:443/2026/12/18/ob_1797601561_th.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
